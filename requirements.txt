@@ -1,0 +1,22 @@
+# 维基百科RAG系统依赖包
+
+# LangChain 核心框架
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+
+# 文本分割
+langchain-text-splitters>=0.2.0
+
+# 向量数据库
+faiss-cpu>=1.8.0
+
+# 阿里云通义千问/百炼相关
+dashscope>=1.20.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 基础依赖
+python-dateutil>=2.8.0
